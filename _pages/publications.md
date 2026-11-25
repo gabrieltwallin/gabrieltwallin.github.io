@@ -17,6 +17,7 @@ author_profile: true
 **Preprints**
 
 Underlined are student or postdoc authors under my supervision.
+* **Wallin, G.** & Huang, Q. Differential Item Functioning: Methodological Advances in Detection, Identification, and Interpretation. [Preprint](https://arxiv.org/abs/2611.31696) 
 * <u>Ma, Y.</u>, Ishida, S., Cain, K., & **Wallin, G.** Interpreting Learning Under Competing Models: Joint and Stepwise Approaches for Dynamic Cognitive Diagnosis. [Preprint](https://arxiv.org/abs/2606.06804) 
 * **Wallin, G.** & Bhaktha, N. A Latent Variable Model for Response Times with Individual-Specific Change-Points. [Preprint](https://arxiv.org/abs/2605.29182)
 * **Wallin, G.** & Huang, Q. Latent Impact and Differential Item Functioning Analysis for Asymmetric IRT Models. [Preprint](https://arxiv.org/abs/2605.05684)
