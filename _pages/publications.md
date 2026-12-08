@@ -20,12 +20,12 @@ Underlined are student or postdoc authors under my supervision.
 * **Wallin, G.** & Huang, Q. Differential Item Functioning: Methodological Advances in Detection, Identification, and Interpretation. [Preprint](https://arxiv.org/abs/2611.31696) 
 * <u>Ma, Y.</u>, Ishida, S., Cain, K., & **Wallin, G.** Interpreting Learning Under Competing Models: Joint and Stepwise Approaches for Dynamic Cognitive Diagnosis. [Preprint](https://arxiv.org/abs/2606.06804) 
 * **Wallin, G.** & Bhaktha, N. A Latent Variable Model for Response Times with Individual-Specific Change-Points. [Preprint](https://arxiv.org/abs/2605.29182)
-* **Wallin, G.** & Huang, Q. Latent Impact and Differential Item Functioning Analysis for Asymmetric IRT Models. [Preprint](https://arxiv.org/abs/2605.05684)
 * <u>Ma, Y.</u>, Ishida, S., Cain, K., & **Wallin, G.** NLP-Informed Dynamic Cognitive Diagnosis Modelling. [Preprint](https://arxiv.org/abs/2604.07179)
 
 
   
 **Publications**
+* **Wallin, G.** & Huang, Q. (2026). Latent Impact and Differential Item Functioning Analysis for Asymmetric IRT Models. Accepted for publication in the *British Journal of Mathematical and Statistical Psychology*. [Preprint](https://arxiv.org/abs/2605.05684)
 * **Wallin, G.** & Huang, Q. (2026). A Hybrid Latent-Class Item Response Model for Detecting Measurement Non-Invariance in Ordinal Scales. Accepted for publication in the *British Journal of Mathematical and Statistical Psychology*. [Preprint](https://arxiv.org/abs/2601.17612)
 * <u>Ma, Y.</u>, Ushakova, A., Cain, K., & **Wallin, G.** (2026). A statistical framework for dynamic cognitive diagnosis in digital learning environments. Accepted for publication in *Journal of the Royal Statistical Society - Series A*. [Link to paper](https://academic.oup.com/jrsssa/advance-article/doi/10.1093/jrsssa/qnag104/8789468).
 * <u>Ma, Y.</u>, **Wallin, G.**, Ushakova, A., & Cain, K. (2026). A Comparison of Joint and Stepwise Dynamic Cognitive Diagnostic Models. Accepted for publication in the Proceedings of the International Meeting of the Psychometric Society 2025. [Preprint](https://arxiv.org/abs/2604.16031).
